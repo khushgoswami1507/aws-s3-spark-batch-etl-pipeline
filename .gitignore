@@ -1,0 +1,48 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+.aws/
+credentials
+
+# Generated datasets
+data/raw/
+data/output/
+*.parquet
+
+# Spark runtime
+spark-warehouse/
+metastore_db/
+derby.log
+.sparkStaging/
+.ivy2/
+.ivy2.5.2/
+
+# Logs
+logs/
+*.log
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+data/batch_001_backup/
+
+# Additional local artifacts
+data/batch_001_backup/
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+.aws/
+credentials

@@ -1,0 +1,19 @@
+{
+    "aws": {
+        "bucket": "khush-retail-spark-datalake",
+        "region": "us-east-1"
+    },
+    "paths": {
+        "bronze": "bronze",
+        "silver": "silver",
+        "gold": "gold",
+        "quarantine": "quarantine",
+        "metadata": "metadata"
+    },
+    "datasets": {
+        "orders": "orders.csv",
+        "customers": "customers.json",
+        "products": "products.csv",
+        "payments": "payments.json"
+    }
+}
